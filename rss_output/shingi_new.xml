@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 04:04:39 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 16:21:35 +0000</lastBuildDate>
     <item>
       <title>特定石綿被害建設業務労働者等認定審査会専門委員会</title>
       <link>https://www.mhlw.go.jp/stf/newpage_26379.html</link>
@@ -37,6 +37,13 @@
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>検討小委員会</title>
+      <link>https://www.mhlw.go.jp/stf/shingi/shingi-tingin_127941_00015.html</link>
+      <description>検討小委員会（更新日: 2026-12-04）</description>
+      <guid isPermaLink="false">https://www.mhlw.go.jp/stf/shingi/shingi-tingin_127941_00015.html</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>医療機器・体外診断薬部会</title>
       <link>https://www.mhlw.go.jp/stf/shingi-yakuji_39206.html</link>
       <description>医療機器・体外診断薬部会（更新日: 2026-11-27）</description>
@@ -44,11 +51,25 @@
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>運営委員会</title>
+      <link>https://www.mhlw.go.jp/stf/shingi-yakuji_39222.html</link>
+      <description>運営委員会（更新日: 2026-12-08）</description>
+      <guid isPermaLink="false">https://www.mhlw.go.jp/stf/shingi-yakuji_39222.html</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>血液事業部会</title>
       <link>https://www.mhlw.go.jp/stf/shingi-yakuji_39205.html</link>
       <description>血液事業部会（更新日: 2026-12-04）</description>
       <guid isPermaLink="false">https://www.mhlw.go.jp/stf/shingi-yakuji_39205.html</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>医薬品第一部会</title>
+      <link>https://www.mhlw.go.jp/stf/shingi-yakuji_39203.html</link>
+      <description>医薬品第一部会（更新日: 2026-11-27）</description>
+      <guid isPermaLink="false">https://www.mhlw.go.jp/stf/shingi-yakuji_39203.html</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>職業安定分科会労働力需給制度部会</title>
@@ -60,9 +81,9 @@
     <item>
       <title>職業安定分科会</title>
       <link>https://www.mhlw.go.jp/stf/shingi/shingi-rousei_126979.html</link>
-      <description>職業安定分科会（更新日: 2026-11-27）</description>
+      <description>職業安定分科会（更新日: 2026-12-08）</description>
       <guid isPermaLink="false">https://www.mhlw.go.jp/stf/shingi/shingi-rousei_126979.html</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>勤労者生活分科会中小企業退職金共済部会</title>
@@ -70,6 +91,13 @@
       <description>勤労者生活分科会中小企業退職金共済部会（更新日: 2026-12-02）</description>
       <guid isPermaLink="false">https://www.mhlw.go.jp/stf/shingi/shingi-rousei_126978.html</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>勤労者生活分科会</title>
+      <link>https://www.mhlw.go.jp/stf/shingi/shingi-rousei_126976.html</link>
+      <description>勤労者生活分科会（更新日: 2026-12-08）</description>
+      <guid isPermaLink="false">https://www.mhlw.go.jp/stf/shingi/shingi-rousei_126976.html</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>労働条件分科会組織再編に伴う労働関係の調整に関する部会</title>
@@ -81,9 +109,16 @@
     <item>
       <title>労働条件分科会</title>
       <link>https://www.mhlw.go.jp/stf/shingi/shingi-rousei_126969_00004.html</link>
-      <description>労働条件分科会（更新日: 2026-12-02）</description>
+      <description>労働条件分科会（更新日: 2026-12-08）</description>
       <guid isPermaLink="false">https://www.mhlw.go.jp/stf/shingi/shingi-rousei_126969_00004.html</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>匿名指定難病関連情報の提供に関する専門委員会</title>
+      <link>https://www.mhlw.go.jp/stf/shingi/other-kenkou_128641_00008.html</link>
+      <description>匿名指定難病関連情報の提供に関する専門委員会（更新日: 2026-12-08）</description>
+      <guid isPermaLink="false">https://www.mhlw.go.jp/stf/shingi/other-kenkou_128641_00008.html</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>疾病対策部会指定難病検討委員会</title>
@@ -121,6 +156,13 @@
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>匿名小児慢性特定疾病関連情報の提供に関する専門委員会</title>
+      <link>https://www.mhlw.go.jp/stf/shingi/other-kenkou_128641_00009.html</link>
+      <description>匿名小児慢性特定疾病関連情報の提供に関する専門委員会（更新日: 2026-12-08）</description>
+      <guid isPermaLink="false">https://www.mhlw.go.jp/stf/shingi/other-kenkou_128641_00009.html</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>医療保険部会</title>
       <link>https://www.mhlw.go.jp/stf/newpage_28708.html</link>
       <description>医療保険部会（更新日: 2026-12-03）</description>
@@ -130,9 +172,9 @@
     <item>
       <title>生活保護基準部会</title>
       <link>https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126702.html</link>
-      <description>生活保護基準部会（更新日: 2026-12-03）</description>
+      <description>生活保護基準部会（更新日: 2026-12-08）</description>
       <guid isPermaLink="false">https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126702.html</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>介護給付費分科会</title>
