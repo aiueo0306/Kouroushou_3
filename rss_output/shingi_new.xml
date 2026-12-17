@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 06:57:08 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 14:07:58 +0000</lastBuildDate>
     <item>
       <title>特定石綿被害建設業務労働者等認定審査会専門委員会</title>
       <link>https://www.mhlw.go.jp/stf/newpage_26379.html</link>
@@ -28,6 +28,13 @@
       <description>過労死等防止対策推進協議会（更新日: 2026-12-09）</description>
       <guid isPermaLink="false">https://www.mhlw.go.jp/stf/shingi/0000061675_224293.html</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>肝炎対策推進協議会</title>
+      <link>https://www.mhlw.go.jp/stf/shingi/shingi-kanen_128247.html</link>
+      <description>肝炎対策推進協議会（更新日: 2026-12-17）</description>
+      <guid isPermaLink="false">https://www.mhlw.go.jp/stf/shingi/shingi-kanen_128247.html</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>ハンセン病元患者家族補償金認定審査会</title>
@@ -65,6 +72,13 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>副作用・感染等被害判定第一部会</title>
+      <link>https://www.mhlw.go.jp/stf/shingi-yakuji_39201.html</link>
+      <description>副作用・感染等被害判定第一部会（更新日: 2026-12-17）</description>
+      <guid isPermaLink="false">https://www.mhlw.go.jp/stf/shingi-yakuji_39201.html</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>薬事審議会</title>
       <link>https://www.mhlw.go.jp/stf/shingi-yakuji_39197.html</link>
       <description>薬事審議会（更新日: 2026-12-10）</description>
@@ -77,6 +91,20 @@
       <description>薬剤師分科会薬剤師国家試験出題基準改定部会（更新日: 2026-12-11）</description>
       <guid isPermaLink="false">https://www.mhlw.go.jp/stf/shingi/shingi-idou_127805.html</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>人材開発分科会監理団体審査部会</title>
+      <link>https://www.mhlw.go.jp/stf/shingi/shingi-rousei_474670.html</link>
+      <description>人材開発分科会監理団体審査部会（更新日: 2026-12-17）</description>
+      <guid isPermaLink="false">https://www.mhlw.go.jp/stf/shingi/shingi-rousei_474670.html</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>職業安定分科会労働力需給制度部会</title>
+      <link>https://www.mhlw.go.jp/stf/shingi/shingi-rousei_126981.html</link>
+      <description>職業安定分科会労働力需給制度部会（更新日: 2026-12-17）</description>
+      <guid isPermaLink="false">https://www.mhlw.go.jp/stf/shingi/shingi-rousei_126981.html</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>職業安定分科会</title>
@@ -105,6 +133,13 @@
       <description>労働条件分科会（更新日: 2026-12-16）</description>
       <guid isPermaLink="false">https://www.mhlw.go.jp/stf/shingi/shingi-rousei_126969_00004.html</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>医療用医薬品迅速・安定供給部会</title>
+      <link>https://www.mhlw.go.jp/stf/shingi/shingi-kousei_467561_00015.html</link>
+      <description>医療用医薬品迅速・安定供給部会（更新日: 2026-12-17）</description>
+      <guid isPermaLink="false">https://www.mhlw.go.jp/stf/shingi/shingi-kousei_467561_00015.html</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>疾病対策部会造血幹細胞移植委員会</title>
@@ -158,9 +193,9 @@
     <item>
       <title>生活保護基準部会</title>
       <link>https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126702.html</link>
-      <description>生活保護基準部会（更新日: 2026-12-15）</description>
+      <description>生活保護基準部会（更新日: 2026-12-17）</description>
       <guid isPermaLink="false">https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126702.html</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>介護給付費分科会</title>
